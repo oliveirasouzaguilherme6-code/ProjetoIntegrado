@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duck Debugging | Contato</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ageGate" class="age-gate">
+    <div class="age-modal">
+      <div class="age-top">
+        <span class="age-badge">Acesso ao site</span>
+        <h2>Antes de entrar</h2>
+        <p>Digite sua idade para continuar.</p>
+      </div>
+
+      <div class="age-form">
+        <input type="number" id="ageInput" placeholder="Digite sua idade">
+        <button id="ageButton" class="btn btn-primary">Entrar no site</button>
+        <p id="ageMessage" class="age-message"></p>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="index.html" class="logo">
+        Duck <span>Debugging</span>
+      </a>
+
+      <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="contato.html" class="active">Contato</a>
+        <a href="jogo/index.html" class="menu-play">Jogar</a>
+        <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">☾</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-top">
+      <div class="container page-top-content">
+        <span class="section-badge">Contato e informações</span>
+        <h1>Contato</h1>
+        <p>
+          Página criada para apresentar o responsável pelo projeto e organizar as informações principais.
+        </p>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container contact-grid">
+        <article class="content-card">
+          <h2>Informações do projeto</h2>
+          <div class="contact-info-list">
+            <div class="contact-info-item">
+              <span>Projeto</span>
+              <strong>Duck Debugging</strong>
+            </div>
+
+            <div class="contact-info-item">
+              <span>Desenvolvedor</span>
+              <strong>Guilherme Oliveira</strong>
+            </div>
+
+            <div class="contact-info-item">
+              <span>Categoria</span>
+              <strong>Jogo de puzzle</strong>
+            </div>
+
+            <div class="contact-info-item">
+              <span>Objetivo</span>
+              <strong>Projeto escolar de site + jogo</strong>
+            </div>
+          </div>
+        </article>
+
+        <article class="content-card">
+          <h2>Mensagem</h2>
+
+          <form class="contact-form">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" placeholder="Digite seu nome">
+
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="Digite seu e-mail">
+
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" rows="6" placeholder="Digite sua mensagem"></textarea>
+
+            <button type="button" class="btn btn-secondary form-button">Enviar mensagem</button>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

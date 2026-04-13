@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Duck Debugging | Sobre</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="ageGate" class="age-gate">
+    <div class="age-modal">
+      <div class="age-top">
+        <span class="age-badge">Acesso ao site</span>
+        <h2>Antes de entrar</h2>
+        <p>Digite sua idade para continuar.</p>
+      </div>
+
+      <div class="age-form">
+        <input type="number" id="ageInput" placeholder="Digite sua idade">
+        <button id="ageButton" class="btn btn-primary">Entrar no site</button>
+        <p id="ageMessage" class="age-message"></p>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-content">
+      <a href="index.html" class="logo">
+        Duck <span>Debugging</span>
+      </a>
+
+      <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="sobre.html" class="active">Sobre</a>
+        <a href="contato.html">Contato</a>
+        <a href="jogo/index.html" class="menu-play">Jogar</a>
+        <button id="themeToggle" class="theme-toggle" aria-label="Alternar tema">☾</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="page-top">
+      <div class="container page-top-content">
+        <span class="section-badge">Conheça o projeto</span>
+        <h1>Sobre o jogo</h1>
+        <p>
+          Duck Debugging é um jogo de puzzle inspirado em lógica, observação e estratégia.
+          A proposta é fazer o jogador pensar antes de agir em cada fase.
+        </p>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container about-grid">
+        <article class="content-card">
+          <h2>O que é o Duck Debugging?</h2>
+          <p>
+            O jogo foi inspirado em experiências de puzzle como Baba Is You, mas com uma proposta visual
+            própria e com foco em um personagem central mais simples e carismático: o pato.
+          </p>
+          <p>
+            O objetivo é usar lógica para entender o cenário e encontrar a solução correta em cada desafio.
+          </p>
+        </article>
+
+        <article class="content-card media-card">
+          <img src="img/print1.png" alt="Primeira imagem do jogo Duck Debugging">
+        </article>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container about-grid reverse-grid">
+        <article class="content-card media-card">
+          <img src="img/print2.png" alt="Segunda imagem do jogo Duck Debugging">
+        </article>
+
+        <article class="content-card">
+          <h2>Como jogar</h2>
+          <p>
+            O jogador deve observar a fase, pensar no caminho correto e mover o pato de forma estratégica.
+            Como é um jogo de puzzle, nem sempre a solução mais óbvia é a melhor.
+          </p>
+          <p>
+            A cada nova fase, o cenário pode trazer obstáculos e exigir mais atenção do jogador.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container single-card-wrap">
+        <article class="content-card">
+          <h2>História do jogo</h2>
+          <p>
+            Em um ambiente tomado por falhas e bugs, Duck precisa atravessar diferentes cenários para restaurar
+            a ordem do sistema. Cada fase representa um novo desafio e exige raciocínio para avançar.
+          </p>
+
+          <div class="page-button-row">
+            <a href="jogo/index.html" class="btn btn-primary btn-cta">Jogar agora</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
